@@ -1,0 +1,49 @@
+@use 'variables'
+
+=default-button($bg, $hover-bg)
+    display: inline-block
+    padding: 18px 24px
+    background-color: $bg
+    color: variables.$white
+    +default-font-sizing
+    border-radius: 10px
+    text-align: center
+    text-decoration: none
+    cursor: pointer
+    border: 1px solid $hover-bg
+    transition: background-color 0.3s, color 0.3s
+    &:hover,
+    &:focus
+        background-color: $hover-bg
+    &:active
+        transform: scale(0.97)
+    &:disabled
+        background-color: gray
+        cursor: not-allowed
+        opacity: 0.6
+
+
+=nav-button-style($bg, $border)
+    padding: 12px 40px
+    background: $bg
+    border: 1px solid $border
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        border-radius: 10px
+        padding: 12px 20px
+    @media (min-width: variables.$breakpoint-desktop)
+        padding: 14px 24px
+
+=nav-button-text($color)
+    text-decoration: none
+    font-weight: variables.$font-weight-medium
+    font-size: 14px
+    color: $color
+    @media (min-width: variables.$breakpoint-desktop)
+        font-size: 18px
+
+=default-font-sizing
+    font-size: 14px
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        font-size: 16px
+    @media (min-width: variables.$breakpoint-desktop)
+        font-size: 18px

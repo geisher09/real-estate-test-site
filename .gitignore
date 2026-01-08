@@ -1,0 +1,49 @@
+# ----------------------
+# WordPress Core (ignore core files, keep your custom themes/plugins)
+# ----------------------
+wp-admin/
+wp-includes/
+index.php
+license.txt
+readme.html
+xmlrpc.php
+wp-*.php
+
+# ----------------------
+# Uploads, caches, backups
+# ----------------------
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/backups/
+wp-content/aiowps_backups/
+
+# ----------------------
+# Local development files
+# ----------------------
+.local/
+.env
+*.sql
+*.zip
+
+# ----------------------
+# Node / build tools
+# ----------------------
+node_modules/
+dist/
+npm-debug.log*
+
+# ----------------------
+# IDE / editor files
+# ----------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# Keep local DB credentials private
+# ----------------------
+wp-config.php

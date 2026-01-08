@@ -1,0 +1,43 @@
+[08-Jan-2026 07:37:19 UTC] PHP Warning:  filemtime(): stat failed for C:\Users\geish\Local Sites\initial-test-site\app\public/wp-content/themes/practice-theme/style.min.css in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\functions.php on line 17
+[08-Jan-2026 07:38:31 UTC] PHP Warning:  filemtime(): stat failed for C:\Users\geish\Local Sites\initial-test-site\app\public/wp-content/themes/practice-theme/style.min.css in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\functions.php on line 17
+[08-Jan-2026 07:38:31 UTC] PHP Warning:  filemtime(): stat failed for C:\Users\geish\Local Sites\initial-test-site\app\public/wp-content/themes/practice-theme/style.min.css in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\functions.php on line 17
+[08-Jan-2026 07:51:30 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\functions.php on line 19
+[08-Jan-2026 07:51:30 UTC] PHP Parse error:  syntax error, unexpected token "}" in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\functions.php on line 19
+[08-Jan-2026 10:58:56 UTC] PHP Warning:  Undefined variable $hero_bg in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php on line 3
+[08-Jan-2026 10:58:56 UTC] PHP Warning:  Undefined variable $hero_title in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php on line 6
+[08-Jan-2026 10:58:56 UTC] PHP Warning:  Undefined variable $hero_desc in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php on line 10
+[08-Jan-2026 10:58:56 UTC] PHP Warning:  Undefined variable $hero_btn in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php on line 14
+[08-Jan-2026 10:58:56 UTC] PHP Warning:  Undefined variable $hero_bg in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php on line 3
+[08-Jan-2026 10:58:56 UTC] PHP Warning:  Undefined variable $hero_title in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php on line 6
+[08-Jan-2026 10:58:56 UTC] PHP Warning:  Undefined variable $hero_desc in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php on line 10
+[08-Jan-2026 10:58:56 UTC] PHP Warning:  Undefined variable $hero_btn in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php on line 14
+[08-Jan-2026 11:10:54 UTC] PHP Warning:  Undefined variable $primary_btn in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php on line 30
+[08-Jan-2026 11:10:54 UTC] PHP Warning:  Undefined variable $secondary_btn in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php on line 36
+[08-Jan-2026 11:10:54 UTC] PHP Fatal error:  Uncaught TypeError: ltrim(): Argument #1 ($string) must be of type string, array given in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-includes\formatting.php:4496
+Stack trace:
+#0 C:\Users\geish\Local Sites\initial-test-site\app\public\wp-includes\formatting.php(4496): ltrim(Array)
+#1 C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php(60): esc_url(Array)
+#2 C:\Users\geish\Local Sites\initial-test-site\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\geish\\...')
+#3 C:\Users\geish\Local Sites\initial-test-site\app\public\wp-blog-header.php(19): require_once('C:\\Users\\geish\\...')
+#4 C:\Users\geish\Local Sites\initial-test-site\app\public\index.php(17): require('C:\\Users\\geish\\...')
+#5 {main}
+  thrown in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-includes\formatting.php on line 4496
+[08-Jan-2026 11:11:13 UTC] PHP Fatal error:  Uncaught TypeError: ltrim(): Argument #1 ($string) must be of type string, array given in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-includes\formatting.php:4496
+Stack trace:
+#0 C:\Users\geish\Local Sites\initial-test-site\app\public\wp-includes\formatting.php(4496): ltrim(Array)
+#1 C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php(60): esc_url(Array)
+#2 C:\Users\geish\Local Sites\initial-test-site\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\geish\\...')
+#3 C:\Users\geish\Local Sites\initial-test-site\app\public\wp-blog-header.php(19): require_once('C:\\Users\\geish\\...')
+#4 C:\Users\geish\Local Sites\initial-test-site\app\public\index.php(17): require('C:\\Users\\geish\\...')
+#5 {main}
+  thrown in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-includes\formatting.php on line 4496
+[08-Jan-2026 11:42:59 UTC] PHP Warning:  Undefined variable $copyright in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\footer.php on line 34
+[08-Jan-2026 13:30:44 UTC] PHP Warning:  filemtime(): stat failed for C:\Users\geish\Local Sites\initial-test-site\app\public/wp-content/themes/practice-theme/js/custom.js in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\functions.php on line 67
+[08-Jan-2026 13:30:45 UTC] PHP Warning:  filemtime(): stat failed for C:\Users\geish\Local Sites\initial-test-site\app\public/wp-content/themes/practice-theme/js/custom.js in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\functions.php on line 67
+[08-Jan-2026 14:58:42 UTC] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php:32
+Stack trace:
+#0 C:\Users\geish\Local Sites\initial-test-site\app\public\wp-includes\template-loader.php(125): include()
+#1 C:\Users\geish\Local Sites\initial-test-site\app\public\wp-blog-header.php(19): require_once('C:\\Users\\geish\\...')
+#2 C:\Users\geish\Local Sites\initial-test-site\app\public\index.php(17): require('C:\\Users\\geish\\...')
+#3 {main}
+  thrown in C:\Users\geish\Local Sites\initial-test-site\app\public\wp-content\themes\practice-theme\front-page.php on line 32

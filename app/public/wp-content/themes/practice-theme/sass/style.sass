@@ -1,0 +1,444 @@
+// Theme Name: Practice Theme
+// Author: G
+// Version: 1.0
+
+// Abstracts
+@use 'abstracts/variables'
+@use 'abstracts/mixins'
+
+/* General Reset */
+body
+    margin: 0
+    font-family: "Urbanist", sans-serif !important
+    font-optical-sizing: auto
+    background: variables.$grey-10
+*,
+*::before,
+*::after
+    box-sizing: border-box
+h1,h2,h3,h4,h5,h6,p
+    margin: 0
+
+/* Headings */
+h1
+    margin: 0
+    font-weight: variables.$font-weight-semibold
+    color: variables.$white
+    font-size: 28px
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        font-size: 46px
+    @media (min-width: variables.$breakpoint-desktop)
+        font-size: 60px
+
+/* Buttons */
+.btn-primary
+  +mixins.default-button($bg: variables.$purple-60, $hover-bg: variables.$purple-62)
+.btn-secondary
+  +mixins.default-button($bg: variables.$grey-08, $hover-bg: variables.$grey-15)
+
+/* Logo */
+.logo-container
+    display: flex
+    flex-direction: column
+    justify-content: center
+    a
+        display: block
+    .logo-desktop,
+    .logo-tablet
+        display: none
+    .logo-mobile
+        display: block
+    @media (min-width: variables.$breakpoint-mobile + 1) and (max-width: variables.$breakpoint-tablet)
+        .logo-tablet
+            display: block
+        .logo-desktop,
+        .logo-mobile
+            display: none
+    @media (min-width: variables.$breakpoint-desktop)
+        .logo-desktop
+            display: block
+        .logo-tablet,
+        .logo-mobile
+            display: none
+
+/* Site Header/Navbar */
+.site-header
+    display: flex
+    justify-content: space-between
+    padding: 20px 16px
+    position: relative
+    border-bottom: 1px solid variables.$grey-15
+    @media (min-width: variables.$breakpoint-mobile + 1) and (max-width: variables.$breakpoint-tablet)
+        padding: 14px 60px
+    @media (min-width: variables.$breakpoint-desktop)
+        padding: 20px 130px
+#menu-primary-menu
+    list-style: none
+    margin: 0
+    padding: 0
+    display: flex    
+    flex-direction: column
+    gap: 10px
+    position: absolute
+    top: 70px
+    right: 0
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1)
+    transform: translateY(-20px)
+    opacity: 0
+    transition: transform 0.3s ease, opacity 0.3s ease
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        display: flex
+        flex-direction: row
+        position: static
+        background: none
+        box-shadow: none
+        gap: 0
+        transform: translateY(0)
+        opacity: 1
+    &.active
+        transform: translateY(0)
+        opacity: 1
+    li
+        +mixins.nav-button-style(variables.$grey-10, variables.$grey-10)
+        transition: background-color 0.3s ease
+        &:hover
+            background: variables.$grey-08
+            border: 1px solid variables.$grey-15
+        a
+            +mixins.nav-button-text(variables.$white)     
+    #menu-item-68
+        display: block
+        @media (min-width: variables.$breakpoint-mobile + 1)
+            display: none
+.contact-us-button
+    +mixins.nav-button-style(variables.$grey-08, variables.$grey-15)
+    height: fit-content
+    display: none
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        display: block
+    .nav-btn
+        +mixins.nav-button-text(variables.$white)
+        transition: font-weight 0.3s ease
+        display: inline-block
+        transition: transform 0.3s ease
+        &:hover
+            transform: translateY(-2px)
+.hamburger
+    display: block
+    background: none
+    border: none
+    cursor: pointer
+    padding: 5px
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        display: none
+    svg
+        width: 25px
+        height: 25px
+        color: variables.$white
+        transition: stroke 0.3s ease
+
+/* Header Banner*/
+.header-banner
+    background-size: 1566px 1046px
+    background-position: center left
+    overflow: hidden
+    border-bottom: 1px solid variables.$grey-15
+    padding: 40px 16px 20px
+    display: flex
+    justify-content: center
+    align-items: center
+    color: variables.$white
+    position: relative
+    +mixins.default-font-sizing
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        padding: 14px 80px
+        background-size: 1566px 1046px
+    @media (min-width: variables.$breakpoint-desktop)
+        padding: 18px 160px
+        background-size: 1920px 1282px
+    a
+        margin: 0 0 0 10px
+        color: variables.$white
+    button
+        cursor: pointer
+        display: flex
+        align-content: center
+        align-items: center
+        background-color: rgba(255, 255, 255, 0.10)
+        border: 0
+        border-radius: 50px
+        width: 26px
+        height: 26px
+        padding: 4px
+        margin: 0 0 0 16px
+        @media (min-width: variables.$breakpoint-mobile + 1)
+            position: absolute
+            right: 18px
+            margin: 0
+        @media (min-width: variables.$breakpoint-desktop)
+            right: 32px
+            width: 32px
+            height: 32px
+        svg
+            color: variables.$white
+
+/* Footer */
+.footer__top
+    background: variables.$grey-08
+    display: flex
+    justify-content: space-between
+    padding: 50px 16px
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        padding: 80px 60px
+    @media (min-width: variables.$breakpoint-desktop)
+        padding: 100px 130px
+    .logo-container
+        margin-right: 80px
+    .menu-primary-menu-container
+        flex: 1
+    #menu-primary-menu-1
+        list-style: none
+        margin: 0
+        padding: 0
+        display: flex
+        justify-content: space-between
+    li
+        a
+            display: inline-block
+            text-decoration: none
+            font-weight: variables.$font-weight-medium
+            font-size: 16px
+            color: variables.$grey-60
+            transform: translateY(0)
+            transition: transform 0.3s ease
+            @media (min-width: variables.$breakpoint-mobile + 1)
+                font-size: 18px
+            @media (min-width: variables.$breakpoint-desktop)
+                font-size: 20px
+            &:hover
+                color: variables.$purple-60
+                transform: translateY(-2px)
+.footer__bottom
+    display: flex
+    justify-content: space-between
+    +mixins.default-font-sizing
+    color: variables.$white
+    flex-direction: column-reverse
+    row-gap: 20px
+    align-items: center
+    padding: 20px 16px
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        flex-direction: row
+        row-gap: 0
+        padding: 12px 60px
+    @media (min-width: variables.$breakpoint-desktop)
+        padding: 16px 130px
+    p
+        margin: 0
+    .nav-btn
+        display: block
+        margin: 0 0 0 40px
+        text-decoration: none
+        color: variables.$white
+    .copyright
+        display: flex
+        align-items: center
+        flex-direction: column
+        row-gap: 10px
+        @media (min-width: variables.$breakpoint-mobile + 1)
+            flex-direction: row
+            row-gap: none
+.footer__socials
+    display: flex
+    gap: 1rem
+.footer__socials
+    a
+        background: variables.$grey-08
+        width: 52px
+        height: 52px
+        border-radius: 50px
+        &:hover
+            svg
+                fill: variables.$purple-65
+        svg
+            padding: 14px
+            fill: #fff
+            transition: fill 0.3s
+
+
+/* Hero Section*/
+.hero-section
+    display: flex
+    flex-wrap: wrap
+    position: relative
+    border-bottom: 1px solid variables.$grey-15
+    flex-direction: column-reverse
+    padding: 40px 16px
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        flex-direction: row
+        padding: 0
+.hero-content
+    display: flex
+    flex-wrap: wrap
+    flex-direction: column
+    row-gap: 60px
+    background: variables.$grey-08
+    flex: 0 0 100%
+    padding: 120px 16px 40px
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        flex: 0 0 50%
+        padding: 40px 100px 40px 60px
+    @media (min-width: variables.$breakpoint-desktop)
+        flex: 0 0 50%
+        padding: 40px 100px 40px 130px
+.hero-description
+    margin: 24px 0 0
+    color: variables.$grey-60
+    font-weight: variables.$font-weight-medium
+    +mixins.default-font-sizing
+.hero__buttons
+    display: flex
+    flex-wrap: wrap
+    gap: 20px
+    a
+        width: 100%
+        @media (min-width: variables.$breakpoint-mobile + 1)
+            width: auto
+.hero__stats
+    width: 100%
+    display: flex
+    flex-wrap: wrap
+    gap: 20px
+    .stat
+        background: variables.$grey-08
+        border: 1px solid variables.$grey-15
+        border-radius: 12px
+        padding: 16px 24px
+        display: flex
+        flex-direction: column
+        row-gap: 2px
+        flex: 0 0 calc(50% - 10px)
+        text-align: center
+        &:last-child:nth-child(odd)
+            flex-basis: 100%
+        @media (min-width: variables.$breakpoint-mobile + 1)
+            flex: 0 0 calc(33.333% - 13.33px) variables.$i
+            text-align: left
+        h2
+            color: variables.$white
+            font-size: 24px
+            @media (min-width: variables.$breakpoint-mobile + 1)
+                font-size: 30px
+            @media (min-width: variables.$breakpoint-desktop)
+                font-size: 40px
+        p
+            color: variables.$grey-60
+            +mixins.default-font-sizing
+.hero-image-container
+    flex: 0 0 100%
+    border-radius: 12px
+    border: 1px solid variables.$grey-15
+    overflow: hidden
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        flex: 0 0 50%
+        border-radius: 0
+        border: none
+.hero__image
+    width: 100%
+    height: 100%
+    object-fit: cover
+.featured-button-container
+    cursor: pointer
+    position: absolute
+    left: 102px
+    height: 175px
+    width: 175px
+    border-radius: 100px
+    background: variables.$grey-08
+    border: 1px solid variables.$grey-15
+    animation: spin 10s linear infinite
+    transform-origin: center center
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        top: 100px variables.$i
+        left: 50%
+        transform: translateX(-50%)
+@keyframes spin
+  from
+    transform: translateX(-50%) rotate(0deg)
+  to
+    transform: translateX(-50%) rotate(360deg)
+.featured-button
+    cursor: pointer
+    position: absolute
+    left: 63px
+    height: 79px
+    width: 79px
+    border-radius: 100px
+    background: variables.$grey-10
+    border: 1px solid variables.$grey-15
+    display: flex
+    justify-content: center
+    align-items: center
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        top: 145px variables.$i
+        left: 50%
+        transform: translateX(-50%)
+    svg
+        height: 35px
+        color: variables.$white
+.circular-container
+    width: 175px
+    height: 175px
+    position: relative
+    border-radius: 50%
+    margin: 70px 0 0
+.circular-container span
+    position: absolute
+    left: 50%
+    top: 50%
+    transform-origin: 0 -70px
+    font-size: 18px
+    white-space: pre
+    color: variables.$white
+
+/*CTA Section*/
+.cta-section
+    background: variables.$grey-08
+    border-bottom: 1px solid variables.$grey-15
+    background-size: cover
+    overflow: hidden
+    padding: 50px 16px
+    @media (min-width: variables.$breakpoint-mobile + 1)
+        padding: 60px
+    @media (min-width: variables.$breakpoint-desktop)
+        padding: 100px 130px
+    .container
+        display: flex
+        justify-content: space-between
+        column-gap: 100px
+        row-gap: 30px
+        flex-direction: column
+        @media (min-width: variables.$breakpoint-mobile + 1)
+            flex-direction: row
+    .cta_title_desc
+        display: flex
+        flex-direction: column
+        @media (min-width: variables.$breakpoint-mobile + 1)
+            max-width: 970px
+        @media (min-width: variables.$breakpoint-desktop)
+            max-width: 1150px
+    h2
+        margin: 0 0 10px
+        color: variables.$white
+        font-weight: variables.$font-weight-semibold
+        font-size: 28px
+        @media (min-width: variables.$breakpoint-mobile + 1)
+            font-size: 38px
+        @media (min-width: variables.$breakpoint-desktop)
+            font-size: 48px
+    p
+        color: variables.$white
+        +mixins.default-font-sizing
+    .btn-primary
+        height: fit-content
+        min-width: max-content
